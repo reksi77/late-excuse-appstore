@@ -10,10 +10,10 @@ import os
 from pathlib import Path
 
 ENTRY = """Blame the Bus writes a funny, send-ready excuse for being late to work in one tap, matched to exactly how late you are.
-• Minutes-late slider: 5 minutes earns a stuck elevator, 40 earns a cancelled bus
-• Tone picker — apologetic, breezy, or formal — with your ETA added
+• Minutes-late slider: 5 minutes earns a stuck elevator, 40 earns a bus that never showed
+• Tone picker — apologetic, breezy, or formal — with your real ETA added
 • Never-repeat log, so you never blame the same train twice
-Copy it, send it before you leave, and walk in calm. Download Blame the Bus and make late look planned."""
+Copy it, send it before you leave, and walk in like it was traffic all along. Download Blame the Bus and make late look planned."""
 
 
 def main() -> None:
